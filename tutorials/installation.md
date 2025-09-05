@@ -1,8 +1,8 @@
-# Python Installation
+# Installation
 
 ## Via pip
 
-Install from [pypi](https://pypi.org/project/deglib/).
+Install from [PyPI](https://pypi.org/project/deglib/). This is best for most users.
 
 ```sh
 pip install deglib
@@ -10,12 +10,20 @@ pip install deglib
 
 ## From Source
 
+You can also compile deglib yourself.
+
+This can be useful if you want to:
+
+* make use of AVX512 instructions
+* have the newest version
+* develop new features
+
 ```sh
 # get the source
 git clone https://github.com/Visual-Computing/DynamicExplorationGraph.git
 cd DynamicExplorationGraph/python/
 
-# create venv
+# create virtualenv
 python -m venv venv && . venv/bin/activate
 
 # install build dependencies

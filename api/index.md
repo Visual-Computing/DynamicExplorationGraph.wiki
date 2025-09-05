@@ -4,9 +4,11 @@ This is the API Documentation for the deglib project.
 
 # Contents:
 
-* [Graphs](graphs.md)
-  * [`SearchGraph`](graphs.md#deglib.graph.SearchGraph)
-  * [`ReadOnlyGraph`](graphs.md#deglib.graph.ReadOnlyGraph)
-  * [`MutableGraph`](graphs.md#deglib.graph.MutableGraph)
-  * [`SizeBoundedGraph`](graphs.md#deglib.graph.SizeBoundedGraph)
-  * [`load_readonly_graph()`](graphs.md#deglib.graph.load_readonly_graph)
+* [Overview Graphs](graphs/index.md)
+  * [SearchGraph](graphs/search_graph.md)
+  * [MutableGraph](graphs/mutable_graph.md)
+  * [ReadOnlyGraph](graphs/read_only_graph.md)
+  * [SizeBoundedGraph](graphs/size_bounded_graph.md)
+* [Graph Builder](builder.md)
+  * [EvenRegularGraphBuilder](builder.md#evenregulargraphbuilder)
+  * [build_from_data()](builder.md#build-from-data)

@@ -12,11 +12,12 @@ It offers performance comparable to HNSW while providing the added benefits of d
 
 # Contents:
 
-* [Python Installation](usage/installation.md)
-  * [Via pip](usage/installation.md#via-pip)
-  * [From Source](usage/installation.md#from-source)
-* [Basic Usage](usage/quickstart.md)
-  * [Multi Query](usage/quickstart.md#multi-query)
-  * [More Options](usage/quickstart.md#more-options)
+* [Tutorials](tutorials/index.md)
+  * [Installation](tutorials/installation.md)
+  * [Quickstart](tutorials/quickstart.md)
+  * [Building Graphs](tutorials/building_graphs.md)
+  * [Searching](tutorials/searching.md)
+  * [FAQ & Caveats](tutorials/faq.md)
 * [API](api/index.md)
-  * [Graphs](api/graphs.md)
+  * [Overview Graphs](api/graphs/index.md)
+  * [Graph Builder](api/builder.md)
